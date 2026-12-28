@@ -1,0 +1,26 @@
+name: Report a mistake
+description: Something in the app does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Leave out names, phone numbers, chip numbers and backup files, and cover them in screenshots.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and system
+      placeholder: Pixel 8, Android 16
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of Nosebook
+      description: It is in Settings, under Problem report

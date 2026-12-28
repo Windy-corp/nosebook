@@ -1,0 +1,30 @@
+name: Correct a translation
+description: A word or a sentence in your language is wrong or sounds odd
+labels: [translation]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What the app says now
+      description: Also name the screen where you saw it
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Use of your text
+      options:
+        - label: I wrote this correction myself, and Nosebook may use and change it in the app, on the site and in the stores, free of charge
+          required: true
